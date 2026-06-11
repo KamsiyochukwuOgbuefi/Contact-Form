@@ -1,0 +1,58 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-black">
+    
+    <main class="py-10 text-white font-serif flex justify-center ">
+        
+        <form action="" id="form" class="flex flex-col gap-3">
+            <div class=" flex flex-col gap-2 ">
+                <label for="FullName">Full Name:</label>
+                <input id="name" type="text" placeholder="Enter your fullname" class="border border-white px-3 py-2">
+
+                <p class="error hidden text-red-700"></p>
+            </div>
+            <div class=" flex flex-col gap-2">
+                <label for="Email">Email:</label>
+                <input id="email" type="text" placeholder="Enter your email" class="border border-white px-3 py-2">
+
+                <p class="error hidden text-red-700"></p>
+            </div>
+            <div class=" flex flex-col gap-2">
+                <label for="Phone number">Phone Number:</label>
+                <input id="phone" type="number" placeholder="Enter your phone number" class="border border-white px-3 py-2">
+
+                <p class="error hidden text-red-700"></p>
+            </div>
+            <div class=" flex flex-col gap-2">
+                <label for="Subject">Subject:</label>
+                <input id="subject" type="text" placeholder="Enter a Subject" class="border border-white px-3 py-2">
+
+                <p class="error hidden text-red-700"></p>
+            </div>
+            <div class="flex flex-col gap-2">
+                <label for="Message">Message:</label>
+                <textarea  name="" id="message" cols="30" placeholder="Enter a Message" class="border border-white px-3 py-2"></textarea>
+
+                <p class="error hidden text-red-700"></p>
+            </div>
+            <div class="flex flex-col gap-2 justify-center items-center mt-4" >
+                <div>
+                    <p class="success hidden  text-green-400"></p>
+                </div>
+                <button id="button" type="submit" class=" bg-white text-black py-2 px-3 uppercase cursor-pointer">Submit</button>
+
+                
+            </div>
+        </form>
+    </main>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>
